@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2b0710">
+<title>Fares ❤️ Rahma</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#2b0710;--bg2:#4a0f1f;--rose:#d9bd84;--blush:#f6ecdf;--gold:#c9a45c}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,var(--bg),var(--bg2),#5c1628,var(--bg));background-size:300% 300%;animation:bg 18s ease infinite;color:var(--blush);font:18px/1.9 Amiri,serif;text-align:center;overflow-wrap:break-word;transition:filter 1s}
+body.final{background-image:radial-gradient(circle at 50% 30%,#6e1a30,#2b0710 55%,#120307)}
+@keyframes bg{50%{background-position:100% 100%}}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+dialog #sky{z-index:0}
+main{position:relative;z-index:1;max-width:480px;margin:auto;padding:calc(76px + env(safe-area-inset-top,0px)) 14px calc(32px + env(safe-area-inset-bottom,0px))}
+#bar{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));inset-inline:8px;display:flex;gap:6px;justify-content:center;z-index:5}
+#bar button{padding:4px 14px;font-size:16px;white-space:nowrap;background:#380a16ee}
+button,.btn,input{font:inherit;border-radius:40px;border:1px solid var(--gold);padding:6px 20px;background:#ffffff14;color:var(--blush);cursor:pointer;text-decoration:none;display:inline-block;min-height:46px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:hover,.btn:hover{background:#ffffff2e}
+input{display:block;width:100%;min-height:52px;margin:12px auto;text-align:center;cursor:text}
+#go{width:100%;min-height:52px}
+.top{font-size:1.35rem;color:var(--gold)}
+.big{font-size:5rem;margin:0;animation:beat 1.4s infinite}
+@keyframes beat{15%{transform:scale(1.15)}}
+h1{font:clamp(2rem,11vw,3.4rem)/1.4 'Great Vibes',cursive;color:var(--gold);margin:0;white-space:nowrap}
+h2{color:var(--rose);font-size:1.5rem}
+section{margin:40px 0}
+.gate-sub{font-size:1.05rem;line-height:1.85;background:#ffffff10;border:1px solid #c9a45c55;border-radius:16px;padding:14px;margin:16px 0}
+#env{width:100%;border-radius:14px;padding:30px;background:linear-gradient(135deg,#8a6420,#f6dc91,#b98a31);color:#3b2105;box-shadow:0 0 40px #e8c27288}
+#env span{display:block;font-size:4rem}
+#env:hover{transform:scale(1.03)}
+#confBtn{width:100%;border-radius:20px;padding:24px 16px;font-size:1.65rem;background:linear-gradient(135deg,#7a1c33,#3b0b18,#7a1c33);border:2px solid var(--gold);box-shadow:0 0 30px #c9a45c66;animation:pulseGold 2.4s infinite}
+#confBtn span{display:block;font-size:3.6rem;line-height:1.2}
+@keyframes pulseGold{0%,100%{box-shadow:0 0 18px #c9a45c55}50%{box-shadow:0 0 38px #f6dc91aa}}
+#counts{display:grid;gap:14px;grid-template-columns:1fr}
+.c{border-top:2px solid var(--gold);padding:8px}
+.c b{display:block;font-size:1.15rem;color:var(--gold)}
+#album{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:24px}
+#album .pic{width:46%;max-width:220px;background:var(--blush);padding:8px 8px 14px;rotate:-3deg;transition:.3s;color:#5b2a52;display:flex;flex-direction:column;align-items:center}
+#album .pic:nth-child(even){rotate:3deg}
+#album .pic:hover{rotate:0deg;scale:1.06}
+#album .img-wrap{width:100%;aspect-ratio:3/4;display:grid;place-items:center;overflow:hidden;background:#efe2d4}
+#album img{width:100%;height:100%;object-fit:cover}
+#album .cap{font-size:.95rem;line-height:1.35;margin-top:8px;color:#4a0f1f;font-weight:700}
+video{display:block;width:100%;max-height:70vh;border-radius:14px;margin-top:14px;background:#120307}
+#icons{display:flex;flex-direction:column;align-items:center;gap:22px}
+#icons button{width:min(100%,420px);border-radius:18px;padding:28px 12px;font-size:1.6rem;background:linear-gradient(160deg,#5c1628,#380a16);box-shadow:0 8px 24px #0006}
+#icons span{display:block;font-size:4.2rem;line-height:1.3;margin-bottom:8px}
+#scan,#site a.btn{display:block;width:min(100%,420px);margin:16px auto;padding:18px;font-size:1.5rem}
+blockquote{margin:20px 0;font-size:1.1rem}
+#heart{width:min(100%,420px)}
+#line{fill:none;stroke:var(--gold);stroke-width:2}
+.s{cursor:pointer;fill:var(--blush);font-size:26px;text-anchor:middle}
+.s.on{fill:var(--gold)}
+.n{font-size:13px;fill:var(--rose)}
+dialog{width:94vw;max-width:620px;max-height:80vh;max-height:80dvh;padding:16px;border:1px solid var(--gold);border-radius:18px;background:#3b0b18f5;color:var(--blush);text-align:center;overscroll-behavior:contain}
+dialog[open]{animation:pop .6s}
+@keyframes pop{from{opacity:0;scale:.7}}
+dialog::backdrop{background:#120307d9}
+#bx{white-space:pre-line;font-size:1.15rem}
+#bx.huge{font-size:1.8rem;color:var(--gold)}
+#bx2 .btn{display:block;width:100%;margin:10px 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div id="bar">
+  <button id="music" hidden>🎵</button>
+  <button data-l="ar">العربية</button>
+  <button data-l="en">English</button>
+</div>
+
+<main id="gate">
+  <p class="top" data-t="ny"></p>
+  <p class="big">💞</p>
+  <p data-t="intro"></p>
+  <p class="gate-sub" data-t="intro2"></p>
+  <input id="pw" type="password" autocomplete="off" data-ph="pw">
+  <button id="go" data-t="enter"></button>
+  <p id="err" role="alert"></p>
+</main>
+
+<main id="site" hidden>
+  <h1 dir="ltr">Fares ❤️ Rahma</h1>
+  <p data-t="ny"></p>
+  <section><button id="env" data-m="letter"><span>💌</span><b data-t="letter"></b></button></section>
+  <section><button id="confBtn" data-m="confession"><span>❤️</span><b data-t="confTitle"></b></button></section>
+  <section id="counts"></section>
+  <section>
+    <h2 data-t="album"></h2>
+    <div id="album"></div>
+    <video id="vid1" src="video1.mp4" controls playsinline preload="metadata"></video>
+    <video id="vid2" src="video2.mp4" controls playsinline preload="metadata"></video>
+  </section>
+  <section><div id="icons"></div></section>
+  <section>
+    <h2 data-t="poetry"></h2>
+    <blockquote dir="rtl" lang="ar">لِعَينَيكِ ما يَلقى الفُؤادُ وَما لَقي<br>وَلِلحُبِّ ما لَم يَبقَ مِنّي وَما بَقي</blockquote>
+    <blockquote dir="rtl" lang="ar">وَما كُنتُ مِمَّن يَدخُلُ العِشقُ قَلبَهُ<br>وَلَكِنَّ مَن يُبصِر جُفونَكِ يَعشَقِ<br><small>المتنبي</small></blockquote>
+    <blockquote dir="rtl" lang="ar">إِنَّ العُيونَ الَّتي في طَرفِها حَوَرٌ<br>قَتَلنَنا ثُمَّ لَم يُحيينَ قَتلانا<br><small>جرير</small></blockquote>
+    <p data-t="words"></p>
+  </section>
+  <section>
+    <h2 data-t="stars"></h2>
+    <p data-t="hint"></p>
+    <svg id="heart" viewBox="0 0 300 280"><polyline id="line"/></svg>
+    <p id="starmsg" class="top"></p>
+  </section>
+  <section>
+    <a class="btn" href="tel:+201095743652" data-t="call"></a>
+    <a class="btn" href="https://wa.me/201095743652" target="_blank" rel="noopener">WhatsApp 💬</a>
+    <p dir="ltr">+20 10 95743652</p>
+  </section>
+  <section>
+    <button id="scan" class="btn" data-m="final">FINAL SCAN</button>
+    <button class="btn" data-m="end" data-t="end"></button>
+  </section>
+</main>
+
+<dialog id="box">
+  <h2 id="bt"></h2>
+  <p id="bx"></p>
+  <div id="bx2"></div>
+  <button class="btn" id="close" data-t="close"></button>
+</dialog>
+
+<audio id="song" src="song.mp3" loop></audio>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const T={
+  ar:{
+    end:'وللحكاية بقية 💍',
+    ny:'بمناسبة رأس السنة.. السنة الجديدة مع أغلى شخص في حياتي ❤️',
+    intro:'إلى من سكنت القلب فصار بها وطنًا.. تفضلي بكلمة المرور يا قلبي.',
+    intro2:'قبل ما تدخلي، عايزك تعرفي إن اللي جوا الموقع ده مش مجرد كلمات مكتوبة، دي مشاعر معرفتش أعبّر عنها بالشكل الكافي، فقررت أجمعهالك في مكان واحد.. يمكن الكلام يوصل لك جزء من اللي جوايا.',
+    pw:'تاريخ ميلادك (مثال: 12/5)',
+    enter:'تفضلي بالدخول',
+    err:'كلمة المرور غير صحيحة، جربي تاني 💔',
+    letter:'رسالة العمر.. إليكِ وحدكِ',
+    confTitle:'ما أخفاه قلبي',
+    album:'لحظاتٌ خلّدها القلب',
+    poetry:'قصائد تليق بعينيكِ 📜',
+    words:'رحمة، لو أنصفتكِ الكلمات لكتبتُ فيكِ عمرًا كاملًا، فعيناكِ قصيدتي وضحكتكِ قافيتها.',
+    stars:'نجومٌ تشهد على حبي ⭐',
+    hint:'اضغطي على النجوم بالترتيب من ١ إلى ١٠',
+    sky:'نجوم السماء لتشهد على حبي ليكي يا قمري ❤️',
+    call:'قلبي في انتظار صوتكِ 📞',
+    close:'إغلاق',
+    photo:'صورة',
+    examCap:'اول يوم امتحان ليكي',
+    bj:'عيد ميلاد رحمة بعد',
+    bm:'عيد ميلاد فارس بعد',
+    met:'من أول يوم اتكلمنا فيه',
+    u:['يوم','ساعة','دقيقة','ثانية']
+  },
+  en:{
+    end:'The final word 💍',
+    ny:'Happy New Year.. a new year with the dearest person in my life ❤️',
+    intro:'To the one who made my heart a home.. please enter your password, my love.',
+    intro2:'Before you enter, know that what is inside this site is not just written words; it is feelings I could not fully express, gathered in one place so you can feel a part of what is in my heart.',
+    pw:'Your birthday (e.g. 12/5)',
+    enter:'Enter',
+    err:'Wrong password, try again 💔',
+    letter:'A private letter for you',
+    confTitle:'What my heart kept hidden',
+    album:'Our photos and memories',
+    poetry:'Poetry 📜',
+    words:'Rahma, if words were enough I would write you my whole life. Your eyes are my poem and your laugh is its rhyme.',
+    stars:'Stars of the sky ⭐',
+    hint:'Tap the stars in order from 1 to 10',
+    sky:'The stars of the sky bear witness to my love for you, my moon ❤️',
+    call:'Contact me here 📞',
+    close:'Close',
+    photo:'Photo',
+    examCap:'Your first exam day',
+    bj:"Rahma's birthday in",
+    bm:"Fares's birthday in",
+    met:'Since we first talked',
+    u:['days','hours','min','sec']
+  }
+};
+
+const M={
+  letter:['💌','رسالة العمر','A lifetime letter',`حبيبتي رحمة،
+يمضي العام، وحين أتأمل أيامه أجدكِ أجمل ما فيه.
+منذ السادس من أبريل ٢٠٢٦ أدركتُ أن بعض اللقاءات لا تمر مرورًا عابرًا، بل تغيّر ما بعدها كله.
+صرتِ السكينة حين يزدحم العالم، والفرحة حين يثقل اليوم، والوطن الذي يعود إليه قلبي.
+لا أعدكِ بأيام تخلو من التعب، لكني أعدكِ أن أكون فيها إلى جواركِ، أصغي إليكِ وأسندكِ وأصون ودّكِ.
+كل عام وأنتِ معي، وكل عام وحبكِ في قلبي أعمق. ❤️`,`My dearest Rahma,
+As the year closes, I find you are the finest thing in it.
+Since 6 April 2026 I have known that some meetings change everything after them.
+You are calm when the world is crowded, joy when the day is heavy, and the home my heart returns to.
+I cannot promise days without hardship, but I promise to be beside you through them.
+May every new year find you with me, and my love for you deeper. ❤️`],
+  confession:['❤️','ما أخفاه قلبي','What my heart kept hidden',`عايز أعترفلك بحاجة، وبكل صراحة ومن غير ما أخبي عنك أي تفصيلة...
+
+أنا كلمت بنات قبلك كتير، لكن خليكي عارفة إنك الوحيدة اللي قدرتي تسيبي أثر حقيقي جوايا، الوحيدة اللي دخلت حياتي وخلّت لكل حاجة معنى مختلف. والباقي مهما كان وجودهم، مكنش حب، كانوا مجرد أوقات فراغ كنت بملاها، ومجرد أشخاص عدّوا في حياتي من غير ما يسيبوا جوايا حاجة تستحق الذكر.
+
+لكن إنتِ كنتِ مختلفة... إنتِ الوحيدة اللي حبيتها من كل قلبي، والوحيدة اللي حسيت معاها إن مشاعري حقيقية، وإن قلبي اختار حد مش عايز يخسره.
+
+ولما كنت ببعد عنك، صدقيني، مكنش ده أبدًا بسبب كره أو إن مشاعري اتغيرت، بالعكس، كان جوايا صراع كبير بين إني أفضل قريب منك عشان إنتِ أكتر حد نفسي يكون معايا، وبين إني أحاول أعمل الصح في حياتي، وأبقى شخص يستحق وجودك، ومظلمكيش معايا في أي حاجة.
+
+ولو الأمر بإيدي، مكنتش اخترت البُعد عنك ولو ليوم واحد، لأن الحقيقة إني مش عايز أخسرك، ولا عايز ييجي يوم تبقي فيه مجرد ذكرى بحاول أفتكرها.
+
+أنا عايزك تعرفي إنك مش مجرد بنت بحبها، إنتِ بقيتي جزء من قلبي، ومن تفكيري، ومن تفاصيل يومي. بقيتي الشخص اللي نفسي أحكيله كل حاجة، واللي وجوده بيطمني، واللي مهما الدنيا أتعبتني بحس إن الكلام معاه بيهوّن عليا.
+
+إنتِ بالنسبالي ملجأ وأمان، وراحة وسط زحمة الدنيا، والشخص اللي نفسي أرجعله وأنا مطمّن إن فيه قلب بيحبني وبيفهمني.
+
+ومهما حصل، عايزك تفضلي فاكرة إنك مش واحدة من ناس كتير عدّوا في حياتي... إنتِ الوحيدة اللي قلبي اختارها بجد، والوحيدة اللي أتمنى أفضل أختارها كل يوم من جديد.
+
+أنا مش بوعدك إن الطريق هيكون دايمًا سهل، لكن بوعدك إن مشاعري ناحيتك مش مجرد كلام حلو، وإن مكانتك عندي أكبر بكتير من إن رسالة واحدة تقدر توصفها. ❤️`,`I want to confess something to you honestly, without hiding a single detail...
+
+I talked to many girls before you, yet know that you are the only one who left a real mark inside me, the only one who gave everything a different meaning. Everyone else was just passing time, never true love.
+
+You were different... the only one I loved with all my heart, the only one who made me feel my feelings were real, and that my heart chose someone it never wants to lose.
+
+Whenever I stepped back, believe me, it was never out of hate or changed feelings. It was a conflict inside me between staying close to you and trying to do what is right so I can deserve you and never be unfair to you.
+
+If it were up to me, I would never choose to be away from you even for a single day.
+
+You are not just someone I love; you became part of my heart, my thoughts, and my daily details—my safe place and calm in a crowded world.
+
+Whatever happens, remember you are the only one my heart truly chose, and the one I hope to keep choosing every new day. ❤️`],
+  eyes:['👀','عينان سكنتا قلبي','The eyes that live in my heart',`في عينيكِ سكون الليل وصفاء الفجر.
+إذا نظرتِ إليّ تاهت مني الكلمات، وصار الصمت أبلغ من كل حديث.
+وإن سُئلتُ عن أكثر الأماكن أمانًا، لقلتُ: نظرة من عينيكِ.`,`Your eyes hold the calm of night and the clarity of dawn. When you look at me, words leave me. The safest place I know is your gaze.`],
+  smile:['😊','ابتسامة تُحيي أيامي','The smile that revives my days',`ابتسامتكِ صباحٌ يشرق في أي ساعة.
+تمحو عن قلبي تعب يوم كامل في لحظة.
+فابقَي مبتسمة، ودعي لي أن أصنع أسباب ابتسامتكِ.`,`Your smile is a sunrise at any hour. It lifts a whole day's weariness in a moment. Keep smiling, and let me give you reasons to.`],
+  beauty:['✨','حُسنٌ أسر فؤادي','Beauty that captured my heart',`جمالكِ ليس ملامح فحسب، بل نورٌ يفيض من قلبكِ.
+رقةٌ في حديثكِ، ونبلٌ في طباعكِ، وحضورٌ يأسر دون تكلّف.
+القمر جميل، لكنكِ أبهى.`,`Your beauty is more than features: it is light from within, grace in your words and a presence that captivates. The moon is lovely; you are lovelier.`],
+  love:['💗','مدى حبي لكِ','How far my love goes','حبك إلى ما لا نهاية ❤️','My love for you is infinite ❤️'],
+  msg:['🌹','رسالة من نبض القلب','A letter from my heartbeat',`لو عاد بي الزمن ألف مرة، لاخترتكِ في كل مرة.`,`If time returned a thousand times, I would choose you each time.`],
+  rom:['🕊️','همساتٌ لمن ملكت روحي','Whispers to the one who owns my soul',`أنتِ لستِ جزءًا من يومي، أنتِ اليوم كله، وأنتِ كل ما يطمئن له قلبي.
+كلما نظرتُ إليكِ أدركتُ أن الحب الحقيقي لا يحتاج ضجيجًا، يكفي أن تكوني هنا، قريبةً من قلبي، ليصبح كل شيء في هذا العالم أجمل. ❤️`,`You are not just a part of my day; you are the whole day, and everything my heart finds peace in. Real love needs no noise—just your presence near me. ❤️`],
+  bold:['🔥','كلامٌ إلى التي يعشقها قلبي','Words to the one my heart adores',`نفسي في لحظة هدوء واحدة نكون فيها لوحدنا، أقرّب منكِ من غير أي مسافات، أضمّكِ لصدري جامد، وأمسك وشكِ بين إيديّ وأقبّل فمكِ برقة وشوق يخلي الدنيا كلها تختفي حوالينا.
+بشتاق لكل تفصيلة فيكِ، لأنفاسكِ القريبة، ولدفء حضنكِ اللي بينسّيني الدنيا وما فيها. ❤️`,`I long for one quiet moment alone together, pulling you close with no distance between us, holding you tight against my chest, cupping your face and kissing your lips softly with a longing that makes the whole world disappear. ❤️`],
+  more:['🎁','برطمان الأشواق','The jar of longing',['أشتاق إليكِ حتى وأنتِ تحدثينني.|I miss you even while we talk.','وجودكِ أثمن هدايا هذا العام.|You are this year’s best gift.','اعتني بنفسكِ، فروحي معكِ.|Take care of yourself, my soul is in you.','معكِ تصير أبسط اللحظات استثنائية.|With you, ordinary becomes special.','نفسـي أخدك في حضني وأقبّل شفايفكِ بكل شوق العالم، وأهمسلك قد إيه إنتِ مجنناني ومش قادر أبطل تفكير فيكِ. 🔥|I want to hold you close, kiss your lips with all the longing in the world, and whisper how deeply you captivate me. 🔥']],
+  final:['🌌','FINAL SCAN','FINAL SCAN',`جاري فحص قلب فارس... النتيجة: مليان رحمة. ❤️
+يا قمري، وصلتي لآخر الموقع، بس حكايتنا لسه في أولها.
+أنا عملت كل ده عشان أقولك حاجة بسيطة: إنتِ غالية عليا أوي.
+غالية في ضحكتك وفي زعلك، في كلامك وفي سكوتك، وفي كل تفصيلة صغيرة إنتِ نفسك مش واخدة بالك منها.
+في السنة الجديدة نفسي نكبر سوا، ونحقق أحلامنا واحد ورا التاني، ونفرح بنجاح بعض.
+نفسي لما تتعبي تلاقيني، ولما تفرحي أكون أول واحد تحكي له.
+ولو اختلفنا، نفتكر إننا في صف واحد، وإن اللي بينا أكبر من أي زعل.
+نفسي نعدّي السنين ونرجع نفتح الصفحة دي ونضحك ونقول: كنا صغيرين، وكان حبنا كبير.
+كل سنة وإنتِ حبيبتي، وكل سنة وإنتِ أماني، وكل سنة وإنتِ أحلى أيامي.
+بحبك يا رحمة، النهارده وبكرة وكل يوم جاي. ❤️
+فارس`,`Scanning Fares's heart... result: full of Rahma. ❤️
+My moon, you reached the end of the site, but our story is only beginning.
+I made all of this to tell you something simple: you are so precious to me, in your laughter and your silence and every small detail.
+This new year I want us to grow together, reach our dreams and celebrate each other.
+When you are tired, find me. When you are happy, tell me first. When we disagree, let us remember we are on the same side.
+Years from now I want to open this page again and say: we were young, and our love was big.
+I love you, Rahma, today, tomorrow and every day after. ❤️
+Fares`],
+  box:['🎁','مفاجآتٌ خبأها قلبي لكِ','Surprises my heart kept for you','اختاري ما يناسب قلبكِ الآن.','Choose what your heart needs now.'],
+  sad:['🌧️','حين يضيق بكِ العالم','When the world weighs on you','لا بأس أن تحزني قليلًا، فلستِ مضطرة أن تكوني قوية طوال الوقت.\nخذي نفسًا هادئًا، ثم كلميني، فأنا أريد أن أسمعكِ.','It is all right to be sad; you need not be strong all the time. Take a slow breath, then call me. I want to hear you.'],
+  miss:['💭','حين يغلبكِ الشوق','When longing takes over','اعلمي أنني في الغالب أشتاق إليكِ في اللحظة نفسها.\nلا تنتظري.. اتصلي بي.','Know that I am most likely missing you too. Do not wait, call me.'],
+  sleep:['🌙','قبل أن تغفو عيناكِ','Before your eyes close','ضعي عن قلبكِ تعب اليوم، ونامي مطمئنة أن هناك من يدعو لكِ.\nتصبحين على خير يا قمري.','Put down the weight of the day and sleep knowing someone is praying for you. Good night, my moon.'],
+  future:['⏳','رسالةٌ إلى غدنا','A letter to our tomorrow','رحمة، كل عام وأنتِ بخير.\nكتبتُ لكِ هذه الكلمات قبل أن يأتي يومكِ بشهور، لأنني أردتُ أن أكون حاضرًا فيه من الآن.\nأتمنى أن تكوني قد حققتِ شيئًا مما تحلمين به، وأن نكون قد ازددنا قربًا وتفاهمًا.\nعام جديد من عمركِ، وأمنيتي أن أظل سببًا في ابتسامتكِ. ❤️','Rahma, happy birthday. I wrote this months before your day because I wanted to be part of it already. I hope one of your dreams has come closer, and that we have grown closer too. May I remain a reason for your smile. ❤️'],
+  end:['💍','وللحكاية بقية','The story goes on','انتهت صفحات الموقع، أما حكايتنا فلا أريد لها نهاية.\nكل ما هنا محاولة صغيرة لأقول إنكِ غالية على قلبي.\nويبقى سؤال واحد: هل تكملين معي العام الجديد؟','The pages end here, but I want no end to our story. All of this is a small way to say you are precious to me. One question remains: will you walk into the new year with me?'],
+  yes:['🥰','أجمل إجابة','The sweetest answer','وهذه أجمل بداية لعام جديد.\nكل عام ونحن معًا. ❤️','What a beautiful way to begin a new year. Here is to us. ❤️']
+};
+
+;[["🌅", "صباحكِ في قلبي", "يبدأ صباحي حين أطمئن عليكِ.", "Your morning in my heart", "My morning starts when I know you are well."], ["🌙", "مساءٌ يليق بكِ", "مساؤكِ هدوء يشبه حضوركِ.", "An evening for you", "May your evening be as calm as you."], ["🌸", "زهرة أيامي", "أزهرت أيامي منذ عرفتكِ.", "Flower of my days", "My days bloomed when I met you."], ["💎", "أغلى ما أملك", "مكانتكِ عندي لا تُقدَّر بثمن.", "My most precious", "Your place in my heart is priceless."], ["🏡", "وطن قلبي", "كل الطرق تعيدني إليكِ.", "My heart's home", "Every road brings me back to you."], ["🎶", "لحن لا ينتهي", "صوتكِ أحب الألحان إلى قلبي.", "An endless melody", "Your voice is my favourite melody."], ["☕", "قهوة وحديث", "أشتهي حديثًا طويلًا معكِ لا ننتبه فيه للوقت.", "Coffee and talk", "I long for a talk with you that forgets time."], ["🌊", "بحر الشوق", "شوقي إليكِ موج لا يهدأ.", "Sea of longing", "My longing for you is a restless tide."], ["⭐", "نجمتي", "بين كل النجوم لا أرى سواكِ.", "My star", "Among all stars I see only you."], ["🕯️", "نور عتمتي", "حين تظلم الدنيا تكونين الضوء.", "Light in my dark", "When the world dims, you are the light."], ["🤲", "دعوة لكِ", "أسأل الله أن يحفظكِ ويسعد قلبكِ.", "A prayer for you", "May God protect you and gladden your heart."], ["💌", "سطر من قلبي", "أنتِ أجمل ما كتبه قدري.", "A line from my heart", "You are the finest line of my fate."], ["🌹", "وردة لكِ", "لو كانت كل ذكرى وردة لامتلأ العالم بها.", "A rose for you", "If every memory were a rose, the world would be full."], ["🦋", "رقة روحكِ", "روحكِ خفيفة تترك أثرًا من فرح.", "Your gentle soul", "Your soul leaves joy wherever it lands."], ["🌈", "بعد المطر", "أنتِ الألوان التي تأتي بعد كل تعب.", "After the rain", "You are the colours after every hardship."], ["🔑", "سر قلبي", "مفتاحه اسمكِ.", "My heart's secret", "Your name is its key."], ["📖", "حكايتنا", "أجمل ما فيها أنها لم تنتهِ بعد.", "Our story", "Its best part is that it is not over."], ["🕰️", "لو توقف الزمن", "لاخترت لحظة أسمع فيها ضحكتكِ.", "If time stopped", "I would pick a moment with your laugh in it."], ["🌷", "خجلكِ الجميل", "في خجلكِ جمال لا يوصف.", "Your lovely shyness", "There is beauty in your shyness beyond words."], ["🤍", "صفاء قلبكِ", "قلبكِ الأبيض أجمل ما أحببت فيكِ.", "Your pure heart", "Your kind heart is what I love most."], ["🍀", "حظي الحلو", "إن سألوني عن الحظ قلت: عرفتها.", "My good luck", "If asked about luck, I say: I met her."], ["🗺️", "إلى أين؟", "إلى أي مكان، ما دمتِ معي.", "Where to?", "Anywhere, as long as you are with me."], ["📸", "صورة لا تغيب", "ملامحكِ محفوظة في ذاكرتي.", "A lasting picture", "Your face is kept in my memory."], ["🌠", "أمنيتي", "أن نحتفل بأعوام كثيرة معًا.", "My wish", "To celebrate many years together."], ["🫶", "وعدي لكِ", "أن أصغي إليكِ قبل أن أحكم.", "My promise", "To listen to you before I judge."], ["🌻", "شمسي", "إليكِ يتجه قلبي دائمًا.", "My sun", "My heart always turns to you."], ["🎀", "دلالكِ", "يليق بكِ الدلال كله.", "Spoil yourself", "You deserve every bit of pampering."], ["💫", "سحر حضوركِ", "بحضوركِ يتغير المكان كله.", "Your presence", "The whole place changes when you arrive."], ["👑", "ملكة قلبي", "عرشكِ فيه لا ينازعكِ عليه أحد.", "Queen of my heart", "No one can contest your throne there."], ["♾️", "إلى الأبد", "أختاركِ اليوم وغدًا.", "Forever", "I choose you today and tomorrow."]].forEach(([i,a,t,e,u],n)=>M['x'+n]=[i,a,e,t,u]);
+
+let L='ar',key,timer;
+
+function type(text,speed){
+  clearInterval(timer);
+  const p=$('#bx'),a=[...text];
+  let i=0;
+  p.textContent='';
+  timer=setInterval(()=>{
+    const box=$('#box'),follow=box.scrollHeight-box.scrollTop-box.clientHeight<60;
+    p.textContent+=a[i++];
+    burst(.02);
+    if(follow)box.scrollTop=box.scrollHeight;
+    if(i>=a.length)clearInterval(timer);
+  },speed||32);
+}
+
+function show(k){
+  key=k;
+  const m=M[k],en=L=='en';
+  $('#bt').textContent=m[0]+' '+m[en?2:1];
+  $('#bx').className=k=='love'?'huge':'';
+  if(!$('#box').open)$('#box').showModal();
+  document.body.classList.toggle('final',k=='final'||k=='confession');
+  $('#box').style.background=k=='final'?'radial-gradient(circle,#8e2a55,#1a0628)':k=='confession'?'radial-gradient(circle,#5c1628,#1a040a)':'';
+  let text=m[en?4:3];
+  if(Array.isArray(m[3]))text=m[3][Math.random()*m[3].length|0].split('|')[+en];
+  const day=new Date(),locked=k=='future'&&!(day.getMonth()==4&&day.getDate()==12);
+  if(locked){
+    const d=Math.round((next(5,12)-new Date(day.getFullYear(),day.getMonth(),day.getDate()))/864e5);
+    text=en?`🔒 This letter opens on your birthday, 12 May. ${d} days left.`:`🔒 هذه الرسالة لا تُفتح إلا في يوم ميلادكِ، ١٢ مايو.
+الأيام الباقية: ${d}`;
+  }
+  const btn=(m,t)=>`<button class="btn" data-m="${m}">${t}</button>`;
+  $('#bx2').innerHTML=k=='box'?['sad','miss','sleep'].map(m=>btn(m,M[m][0]+' '+M[m][en?2:1])).join(''):k=='end'?btn('yes',en?'Yes ❤️':'أيوه ❤️'):'';
+  type(text,k=='confession'?24:k=='final'?30:35);
+  $('#box').scrollTop=0;
+  burst(k=='confession'?8:4);
+}
+
+function lang(l){
+  L=l;
+  const t=T[l];
+  document.documentElement.lang=l;
+  document.documentElement.dir=l=='ar'?'rtl':'ltr';
+  $$('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
+  $('#pw').placeholder=t.pw;
+  $('#err').textContent='';
+  $('#icons').innerHTML=['eyes','smile','beauty','love','msg','rom','bold','more','box','future',...Object.keys(M).filter(k=>/^x\d/.test(k))].map(k=>`<button data-m="${k}"><span>${M[k][0]}</span>${M[k][l=='ar'?1:2]}</button>`).join('');
+  $$('#album .pic .img-wrap:not(.has)').forEach(d=>d.textContent=t.photo+' 📷');
+  const cap6=$('#cap6');if(cap6)cap6.textContent=t.examCap;
+  if($('#starmsg').textContent)$('#starmsg').textContent=t.sky;
+  tick();
+  if($('#box').open)show(key);
+}
+
+function next(m,d){
+  const n=new Date(),today=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+  let x=new Date(n.getFullYear(),m-1,d);
+  if(x<today)x.setFullYear(x.getFullYear()+1);
+  return x;
+}
+
+function tick(){
+  const t=T[L],n=new Date(),f=ms=>{const s=Math.max(0,ms/1000|0);return[s/86400|0,(s/3600|0)%24,(s/60|0)%60,s%60].map((v,i)=>v+' '+t.u[i]).join(' · ')};
+  const bd=(k,m,d)=>[t[k],n.getMonth()==m-1&&n.getDate()==d?'🎂 🎉':f(next(m,d)-n)];
+  $('#counts').innerHTML=[bd('bj',5,12),bd('bm',4,19),[t.met,f(n-new Date(2026,3,6))]].map(([a,b])=>`<div class="c">${a}<b>${b}</b></div>`).join('');
+}
+
+for(let i=1;i<=6;i++){
+  const card=document.createElement('div');card.className='pic';
+  const wrap=document.createElement('div');wrap.className='img-wrap';
+  const im=new Image();im.alt='';im.onload=()=>{wrap.classList.add('has');wrap.replaceChildren(im)};im.src=`${i}.jpg`;
+  card.append(wrap);
+  if(i===6){const cap=document.createElement('div');cap.className='cap';cap.id='cap6';cap.textContent=T[L].examCap;card.append(cap);}
+  $('#album').append(card);
+}
+
+const P=[[150,75],[200,35],[260,50],[275,110],[225,185],[150,255],[75,185],[25,110],[40,50],[100,35]],NS='http://www.w3.org/2000/svg';
+let step=0;
+P.forEach(([x,y],i)=>{
+  const g=document.createElementNS(NS,'g');
+  g.innerHTML=`<circle cx="${x}" cy="${y}" r="18" fill="transparent"/><text x="${x}" y="${y+8}">★</text><text class="n" x="${x}" y="${y+24}">${i+1}</text>`;
+  g.setAttribute('class','s');
+  g.onclick=()=>{
+    if(i!=step)return;
+    step++;
+    g.classList.add('on');
+    const q=P.slice(0,step);
+    if(step==10){q.push(P[0]);$('#starmsg').textContent=T[L].sky;burst(12);}
+    $('#line').setAttribute('points',q.join(' '));
+  };
+  $('#heart').append(g);
+});
+
+const song=$('#song');
+$('#go').onclick=()=>{
+  const v=$('#pw').value.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[\s\u200e\u200f]/g,'').replace(/[-.\\]/g,'/').replace(/\b0+(?=\d)/g,'');
+  if(v!='12/5'&&v!='5/12'){$('#err').textContent=T[L].err;return;}
+  $('#gate').hidden=true;
+  $('#site').hidden=false;
+  $('#music').hidden=false;
+  $('#pw').blur();
+  const up=()=>{window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0;};
+  up();setTimeout(up,100);setTimeout(up,400);
+  song.play().catch(()=>{});
+  burst(6);
+};
+$('#pw').onkeydown=e=>{if(e.key=='Enter')$('#go').click()};
+$('#music').onclick=()=>song.paused?song.play().catch(()=>{}):song.pause();
+song.onplay=()=>$('#music').textContent='⏸️';
+song.onpause=()=>$('#music').textContent='🎵';
+const vids=$$('video');
+vids.forEach(v=>v.addEventListener('play',()=>{song.pause();vids.forEach(o=>o!==v&&o.pause());}));
+song.addEventListener('play',()=>vids.forEach(v=>v.pause()));
+document.onclick=e=>{
+  const b=e.target.closest('[data-m]');if(b)show(b.dataset.m);
+  const l=e.target.closest('[data-l]');if(l)lang(l.dataset.l);
+};
+$('#close').onclick=()=>$('#box').close();
+$('#box').onclose=()=>{clearInterval(timer);document.body.classList.remove('final');document.body.append(cv)};
+
+const cv=$('#sky'),c=cv.getContext('2d');let H=[];
+function add(y){H.push({x:Math.random()*innerWidth,y,v:.4+Math.random(),s:9+Math.random()*9,e:['❤','✦'][Math.random()*2|0]})}
+function burst(n){if(n<1&&Math.random()>n)return;if($('#box').open)$('#box').append(cv);for(let i=0;i<n&&H.length<20;i++)add(innerHeight+Math.random()*60)}
+function draw(){
+  if(cv.width!=innerWidth||cv.height!=innerHeight){cv.width=innerWidth;cv.height=innerHeight;}
+  c.clearRect(0,0,cv.width,cv.height);
+  if(H.length<8&&Math.random()<.02)add(cv.height+20);
+  H=H.filter(h=>(h.y-=h.v)>-30);
+  c.globalAlpha=.3;
+  for(const h of H){c.font=h.s+'px serif';c.fillStyle='#c9a45c';c.fillText(h.e,h.x+Math.sin(h.y/40)*12,h.y);}
+  requestAnimationFrame(draw);
+}
+lang('ar');
+setInterval(tick,1000);
+draw();
+</script>
+</body>
+</html>
